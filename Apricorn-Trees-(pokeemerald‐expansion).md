@@ -12,7 +12,7 @@ Depends on ghoulslash's Expanded Overworlds branch for the time being (likely go
 
 This feature branch stores the tree states' using a bitfield in `SaveBlock3` where each tree uses a single bit.
 
-Has support for ghoulslash's Item Descriptions, just uncomment the commented out lines from  https://github.com/GraionDilach/spinarakgreen/commit/9b202818b6074bd33f210ecccf84ad10c001b97a#diff-0b5bfa68c44956929a335c2bec2960943f680fcbfd7a3ebdecc4997260f01301R21 
+Has support for ghoulslash's Item Descriptions, just uncomment the commented out lines from https://github.com/rh-hideout/pokeemerald-expansion/commit/d63bfde179ca2bda9d8ae5479fdd81fa84f794e3#diff-0b5bfa68c44956929a335c2bec2960943f680fcbfd7a3ebdecc4997260f01301R21
 
 ### Adding a new apricorn tree
 
