@@ -1,6 +1,6 @@
 # [Apricorn Trees (pokeemerald-expansion)](https://github.com/GraionDilach/spinarakgreen/tree/pokeemerald-expansion-apricorntrees)
 
-This branch reimplements the GSC Apricorn Tree functionality on top of pokeemerald-expansion version 1.8.0.
+This branch reimplements the GSC Apricorn Tree functionality on top of pokeemerald-expansion version 1.8.X.
 
 ![apricot_tree](https://github.com/GraionDilach/spinarakgreen/assets/1136302/0f0c3f8c-1130-42f2-9f3c-8a31d6bcf98a)
 
